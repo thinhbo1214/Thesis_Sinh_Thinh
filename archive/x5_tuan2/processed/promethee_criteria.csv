@@ -1,0 +1,7 @@
+﻿tieu_chi,mo_ta,huong,don_vi
+qini,Hệ số Qini trên toàn bộ dự đoán out-of-fold,max,tỷ lệ
+uplift_top10,Uplift thực tế trong 10% khách xếp cao nhất,max,tỷ lệ
+uplift_top30,Uplift thực tế trong 30% khách xếp cao nhất,max,tỷ lệ
+qini_ci_width,Độ rộng KTC 95% bootstrap của Qini (độ chính xác ước lượng),min,tỷ lệ
+qini_fold_std,Độ lệch chuẩn Qini giữa 5 fold (độ ổn định),min,tỷ lệ
+fit_seconds_per_fold,Thời gian huấn luyện + dự đoán trung bình mỗi fold,min,giây

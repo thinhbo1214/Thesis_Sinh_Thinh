@@ -1,0 +1,6 @@
+﻿Ký hiệu,Phương án,g1: Uplift (USD/tuần),g2: Điểm RFM S,g3: Chi phí kỳ vọng c_i (USD)
+w,Trọng số,0.5,0.25,0.25
+,Hướng,max,max,min
+,Hàm ưu tiên,Linear,Linear,V-shape
+q,Ngưỡng bàng quan,1.306471,1,
+p,Ngưỡng ưu tiên hẳn,13.064715,5,0.091172

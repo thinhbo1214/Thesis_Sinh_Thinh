@@ -1,0 +1,5 @@
+model,qini_dr,uplift_top10_dr,uplift_top30_dr,qini_dr_ci_width,qini_dr_fold_std,fit_seconds_per_fold
+X-learner,0.488156,-1.149318,0.646836,1.793713,0.966359,0.164858
+DR-learner,1.078266,0.874955,2.790034,2.098185,0.817018,0.403071
+Response model,-0.549424,-15.00108,-2.850585,2.065397,1.104922,0.029637
+Ngẫu nhiên,0.245012,0.30646,-0.924298,1.452424,1.145994,1.9e-05

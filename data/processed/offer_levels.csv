@@ -1,0 +1,4 @@
+level,quantile,value,share_of_redemptions,n_matched,n_redemptions
+low,0.1,0.5,0.1581832419733751,1277,2318
+mid,0.5,1.0,0.5559906029757243,1277,2318
+high,0.95,2.0,0.060297572435395456,1277,2318

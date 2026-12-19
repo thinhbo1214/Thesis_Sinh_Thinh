@@ -1,0 +1,56 @@
+# PDF gốc (sách, bài báo) — không commit, chỉ giữ thư mục rỗng
+references/pdf/*
+!references/pdf/.gitkeep
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node (web app)
+node_modules/
+dist/
+build/
+
+# Biến môi trường, bí mật
+.env
+.env.*
+
+# Cấu hình Claude Code cá nhân
+.claude/settings.local.json
+
+# Toàn văn chuyển từ PDF (bản quyền) — không commit, chỉ giữ mục lục *.toc.md
+# Tạo lại bằng: python references/pdf_to_md.py
+references/md/*.md
+!references/md/*.toc.md
+
+# Dữ liệu X5 gốc (lớn) — không commit, xem data/raw/README.md để tải
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/README.md
+
+# Dữ liệu trung gian lớn, tạo lại bằng code
+data/processed/features.parquet
+data/processed/predictions.csv
+data/processed/client_segments.csv
+
+# Tuần 3: dữ liệu Dunnhumby gốc và file trung gian của Thịnh — KHÔNG commit (repo public, có household_key)
+data/raw/dunnhumby/
+data/interim/
+# Kết quả từng hộ (có household_key) — chỉ để local, KHÔNG commit (repo public)
+data/processed/ho/
+# Dữ liệu cho giao diện Streamlit (có household_key) — chỉ local
+data/processed/app/
+# Bản tải Dunnhumby để ở gốc repo (CSV gốc, có household_key) — KHÔNG commit
+dunnhumby_The-Complete-Journey CSV/
+# Cache của pytest
+.pytest_cache/

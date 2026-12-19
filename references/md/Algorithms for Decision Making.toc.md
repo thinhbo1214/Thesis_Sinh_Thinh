@@ -1,0 +1,321 @@
+# Mục lục (bookmark): Algorithms for Decision Making.pdf
+
+Cột `pdf` = số trang trong file PDF; `printed` = số trang in trong sách.
+
+- Preface — pdf=19, printed=xix
+- Acknowledgments — pdf=21, printed=xxi
+- Introduction — pdf=23, printed=1
+  - Decision Making — pdf=23, printed=1
+  - Applications — pdf=24, printed=2
+  - Methods — pdf=27, printed=5
+  - History — pdf=29, printed=7
+  - Societal Impact — pdf=34, printed=12
+  - Overview — pdf=36, printed=14
+- I Probabilistic Reasoning — pdf=39, printed=17
+  - Representation — pdf=41, printed=19
+    - Degrees of Belief and Probability — pdf=41, printed=19
+    - Probability Distributions — pdf=42, printed=20
+    - Joint Distributions — pdf=47, printed=25
+    - Conditional Distributions — pdf=51, printed=29
+    - Bayesian Networks — pdf=55, printed=33
+    - Conditional Independence — pdf=57, printed=35
+    - Summary — pdf=60, printed=38
+    - Exercises — pdf=60, printed=38
+  - Inference — pdf=65, printed=43
+    - Inference in Bayesian Networks — pdf=65, printed=43
+    - Inference in Naive Bayes Models — pdf=70, printed=48
+    - Sum-Product Variable Elimination — pdf=71, printed=49
+    - Belief Propagation — pdf=75, printed=53
+    - Computational Complexity — pdf=75, printed=53
+    - Direct Sampling — pdf=76, printed=54
+    - Likelihood Weighted Sampling — pdf=79, printed=57
+    - Gibbs Sampling — pdf=82, printed=60
+    - Inference in Gaussian Models — pdf=85, printed=63
+    - Summary — pdf=87, printed=65
+    - Exercises — pdf=87, printed=65
+  - Parameter Learning — pdf=93, printed=71
+    - Maximum Likelihood Parameter Learning — pdf=93, printed=71
+    - Bayesian Parameter Learning — pdf=97, printed=75
+    - Nonparametric Learning — pdf=104, printed=82
+    - Learning with Missing Data — pdf=104, printed=82
+    - Summary — pdf=111, printed=89
+    - Exercises — pdf=111, printed=89
+  - Structure Learning — pdf=117, printed=95
+    - Bayesian Network Scoring — pdf=117, printed=95
+    - Directed Graph Search — pdf=119, printed=97
+    - Markov Equivalence Classes — pdf=123, printed=101
+    - Partially Directed Graph Search — pdf=124, printed=102
+    - Summary — pdf=126, printed=104
+    - Exercises — pdf=127, printed=105
+  - Simple Decisions — pdf=131, printed=109
+    - Constraints on Rational Preferences — pdf=131, printed=109
+    - Utility Functions — pdf=132, printed=110
+    - Utility Elicitation — pdf=134, printed=112
+    - Maximum Expected Utility Principle — pdf=135, printed=113
+    - Decision Networks — pdf=136, printed=114
+    - Value of Information — pdf=139, printed=117
+    - Irrationality — pdf=142, printed=120
+    - Summary — pdf=142, printed=120
+    - Exercises — pdf=145, printed=123
+- II Sequential Problems — pdf=149, printed=127
+  - Exact Solution Methods — pdf=151, printed=129
+    - Markov Decision Processes — pdf=151, printed=129
+    - Policy Evaluation — pdf=154, printed=132
+    - Value Function Policies — pdf=156, printed=134
+    - Policy Iteration — pdf=158, printed=136
+    - Value Iteration — pdf=160, printed=138
+    - Asynchronous Value Iteration — pdf=161, printed=139
+    - Linear Program Formulation — pdf=164, printed=142
+    - Linear Systems with Quadratic Reward — pdf=166, printed=144
+    - Summary — pdf=169, printed=147
+    - Exercises — pdf=171, printed=149
+  - Approximate Value Functions — pdf=179, printed=157
+    - Parametric Representations — pdf=179, printed=157
+    - Nearest Neighbor — pdf=181, printed=159
+    - Kernel Smoothing — pdf=182, printed=160
+    - Linear Interpolation — pdf=185, printed=163
+    - Simplex Interpolation — pdf=186, printed=164
+    - Linear Regression — pdf=190, printed=168
+    - Neural Network Regression — pdf=192, printed=170
+    - Summary — pdf=193, printed=171
+    - Exercises — pdf=195, printed=173
+  - Online Planning — pdf=199, printed=177
+    - Receding Horizon Planning — pdf=199, printed=177
+    - Lookahead with Rollouts — pdf=201, printed=179
+    - Forward Search — pdf=201, printed=179
+    - Branch and Bound — pdf=204, printed=182
+    - Sparse Sampling — pdf=205, printed=183
+    - Monte Carlo Tree Search — pdf=205, printed=183
+    - Heuristic Search — pdf=215, printed=193
+    - Labeled Heuristic Search — pdf=215, printed=193
+    - Open-Loop Planning — pdf=218, printed=196
+    - Summary — pdf=226, printed=204
+    - Exercises — pdf=227, printed=205
+  - Policy Search — pdf=231, printed=209
+    - Approximate Policy Evaluation — pdf=231, printed=209
+    - Local Search — pdf=233, printed=211
+    - Genetic Algorithms — pdf=233, printed=211
+    - Cross Entropy Method — pdf=237, printed=215
+    - Evolution Strategies — pdf=238, printed=216
+    - Isotropic Evolutionary Strategies — pdf=239, printed=217
+    - Summary — pdf=243, printed=221
+    - Exercises — pdf=243, printed=221
+  - Policy Gradient Estimation — pdf=247, printed=225
+    - Finite Difference — pdf=247, printed=225
+    - Regression Gradient — pdf=250, printed=228
+    - Likelihood Ratio — pdf=252, printed=230
+    - Reward-to-Go — pdf=253, printed=231
+    - Baseline Subtraction — pdf=257, printed=235
+    - Summary — pdf=261, printed=239
+    - Exercises — pdf=261, printed=239
+  - Policy Gradient Optimization — pdf=265, printed=243
+    - Gradient Ascent Update — pdf=265, printed=243
+    - Restricted Gradient Update — pdf=267, printed=245
+    - Natural Gradient Update — pdf=269, printed=247
+    - Trust Region Update — pdf=270, printed=248
+    - Clamped Surrogate Objective — pdf=273, printed=251
+    - Summary — pdf=279, printed=257
+    - Exercises — pdf=280, printed=258
+  - Actor-Critic Methods — pdf=283, printed=261
+    - Actor-Critic — pdf=283, printed=261
+    - Generalized Advantage Estimation — pdf=284, printed=262
+    - Deterministic Policy Gradient — pdf=288, printed=266
+    - Actor-Critic with Monte Carlo Tree Search — pdf=290, printed=268
+    - Summary — pdf=293, printed=271
+    - Exercises — pdf=293, printed=271
+  - Policy Validation — pdf=297, printed=275
+    - Performance Metric Evaluation — pdf=297, printed=275
+    - Rare Event Simulation — pdf=301, printed=279
+    - Robustness Analysis — pdf=304, printed=282
+    - Trade Analysis — pdf=307, printed=285
+    - Adversarial Analysis — pdf=307, printed=285
+    - Summary — pdf=311, printed=289
+    - Exercises — pdf=311, printed=289
+- III Model Uncertainty — pdf=313, printed=291
+  - Exploration and Exploitation — pdf=315, printed=293
+    - Bandit Problems — pdf=315, printed=293
+    - Bayesian Model Estimation — pdf=317, printed=295
+    - Undirected Exploration Strategies — pdf=317, printed=295
+    - Directed Exploration Strategies — pdf=321, printed=299
+    - Optimal Exploration Strategies — pdf=322, printed=300
+    - Exploration with Multiple States — pdf=325, printed=303
+    - Summary — pdf=325, printed=303
+    - Exercises — pdf=327, printed=305
+  - Model-Based Methods — pdf=333, printed=311
+    - Maximum Likelihood Models — pdf=333, printed=311
+    - Update Schemes — pdf=334, printed=312
+    - Exploration — pdf=337, printed=315
+    - Bayesian Methods — pdf=341, printed=319
+    - Bayes-adaptive MDPs — pdf=342, printed=320
+    - Posterior Sampling — pdf=345, printed=323
+    - Summary — pdf=347, printed=325
+    - Exercises — pdf=347, printed=325
+  - Model-Free Methods — pdf=351, printed=329
+    - Incremental Estimation of the Mean — pdf=351, printed=329
+    - Q-Learning — pdf=352, printed=330
+    - Sarsa — pdf=354, printed=332
+    - Eligibility Traces — pdf=357, printed=335
+    - Reward Shaping — pdf=359, printed=337
+    - Action Value Function Approximation — pdf=359, printed=337
+    - Experience Replay — pdf=361, printed=339
+    - Summary — pdf=364, printed=342
+    - Exercises — pdf=367, printed=345
+  - Imitation Learning — pdf=371, printed=349
+    - Behavioral Cloning — pdf=371, printed=349
+    - Dataset Aggregation — pdf=374, printed=352
+    - Stochastic Mixing Iterative Learning — pdf=374, printed=352
+    - Maximum Margin Inverse Reinforcement Learning — pdf=377, printed=355
+    - Maximum Entropy Inverse Reinforcement Learning — pdf=381, printed=359
+    - Generative Adversarial Imitation Learning — pdf=385, printed=363
+    - Summary — pdf=387, printed=365
+    - Exercises — pdf=388, printed=366
+- IV State Uncertainty — pdf=393, printed=371
+  - Beliefs — pdf=395, printed=373
+    - Belief Initialization — pdf=395, printed=373
+    - Discrete State Filter — pdf=396, printed=374
+    - Linear Gaussian Filter — pdf=399, printed=377
+    - Extended Kalman Filter — pdf=401, printed=379
+    - Unscented Kalman Filter — pdf=402, printed=380
+    - Particle Filter — pdf=406, printed=384
+    - Particle Injection — pdf=410, printed=388
+    - Summary — pdf=411, printed=389
+    - Exercises — pdf=414, printed=392
+  - Exact Belief State Planning — pdf=421, printed=399
+    - Belief-State Markov Decision Processes — pdf=421, printed=399
+    - Conditional Plans — pdf=422, printed=400
+    - Alpha Vectors — pdf=425, printed=403
+    - Pruning — pdf=426, printed=404
+    - Value Iteration — pdf=430, printed=408
+    - Linear Policies — pdf=433, printed=411
+    - Summary — pdf=433, printed=411
+    - Exercises — pdf=436, printed=414
+  - Offline Belief State Planning — pdf=441, printed=419
+    - Fully Observable Value Approximation — pdf=441, printed=419
+    - Fast Informed Bound — pdf=443, printed=421
+    - Fast Lower Bounds — pdf=444, printed=422
+    - Point-Based Value Iteration — pdf=445, printed=423
+    - Randomized Point-Based Value Iteration — pdf=447, printed=425
+    - Sawtooth Upper Bound — pdf=450, printed=428
+    - Point Selection — pdf=454, printed=432
+    - Sawtooth Heuristic Search — pdf=456, printed=434
+    - Triangulated Value Functions — pdf=459, printed=437
+    - Summary — pdf=461, printed=439
+    - Exercises — pdf=462, printed=440
+  - Online Belief State Planning — pdf=467, printed=445
+    - Lookahead with Rollouts — pdf=467, printed=445
+    - Forward Search — pdf=467, printed=445
+    - Branch and Bound — pdf=470, printed=448
+    - Sparse Sampling — pdf=470, printed=448
+    - Monte Carlo Tree Search — pdf=471, printed=449
+    - Determinized Sparse Tree Search — pdf=473, printed=451
+    - Gap Heuristic Search — pdf=474, printed=452
+    - Summary — pdf=478, printed=456
+    - Exercises — pdf=481, printed=459
+  - Controller Abstractions — pdf=485, printed=463
+    - Controllers — pdf=485, printed=463
+    - Policy Iteration — pdf=489, printed=467
+    - Nonlinear Programming — pdf=492, printed=470
+    - Gradient Ascent — pdf=497, printed=475
+    - Summary — pdf=499, printed=477
+    - Exercises — pdf=501, printed=479
+- V Multiagent Systems — pdf=505, printed=483
+  - Multiagent Reasoning — pdf=507, printed=485
+    - Simple Games — pdf=507, printed=485
+    - Response Models — pdf=508, printed=486
+    - Dominant Strategy Equilibrium — pdf=511, printed=489
+    - Nash Equilibrium — pdf=512, printed=490
+    - Correlated Equilibrium — pdf=514, printed=492
+    - Iterated Best Response — pdf=517, printed=495
+    - Hierarchical Softmax — pdf=517, printed=495
+    - Fictitious Play — pdf=518, printed=496
+    - Gradient Ascent — pdf=523, printed=501
+    - Summary — pdf=523, printed=501
+    - Exercises — pdf=525, printed=503
+  - Sequential Problems — pdf=531, printed=509
+    - Markov Games — pdf=531, printed=509
+    - Response Models — pdf=533, printed=511
+    - Nash Equilibrium — pdf=534, printed=512
+    - Fictitious Play — pdf=535, printed=513
+    - Gradient Ascent — pdf=537, printed=515
+    - Nash Q-Learning — pdf=540, printed=518
+    - Summary — pdf=542, printed=520
+    - Exercises — pdf=544, printed=522
+  - State Uncertainty — pdf=547, printed=525
+    - Partially Observable Markov Games — pdf=547, printed=525
+    - Policy Evaluation — pdf=549, printed=527
+    - Nash Equilibrium — pdf=551, printed=529
+    - Dynamic Programming — pdf=554, printed=532
+    - Summary — pdf=556, printed=534
+    - Exercises — pdf=556, printed=534
+  - Collaborative Agents — pdf=559, printed=537
+    - Decentralized Partially Observable Markov Decision Processes — pdf=559, printed=537
+    - Subclasses — pdf=560, printed=538
+    - Dynamic Programming — pdf=563, printed=541
+    - Iterated Best Response — pdf=564, printed=542
+    - Heuristic Search — pdf=564, printed=542
+    - Nonlinear Programming — pdf=565, printed=543
+    - Summary — pdf=568, printed=546
+    - Exercises — pdf=570, printed=548
+- Appendices — pdf=573, printed=551
+  - Mathematical Concepts — pdf=575, printed=553
+    - Measure Spaces — pdf=575, printed=553
+    - Probability Spaces — pdf=576, printed=554
+    - Metric Spaces — pdf=576, printed=554
+    - Normed Vector Spaces — pdf=576, printed=554
+    - Positive Definiteness — pdf=578, printed=556
+    - Convexity — pdf=578, printed=556
+    - Information Content — pdf=579, printed=557
+    - Entropy — pdf=580, printed=558
+    - Cross Entropy — pdf=580, printed=558
+    - Relative Entropy — pdf=581, printed=559
+    - Gradient Ascent — pdf=581, printed=559
+    - Taylor Expansion — pdf=582, printed=560
+    - Monte Carlo Estimation — pdf=583, printed=561
+    - Importance Sampling — pdf=584, printed=562
+    - Contraction Mappings — pdf=584, printed=562
+    - Graphs — pdf=586, printed=564
+  - Probability Distributions — pdf=587, printed=565
+  - Computational Complexity — pdf=589, printed=567
+    - Asymptotic Notation — pdf=589, printed=567
+    - Time Complexity Classes — pdf=591, printed=569
+    - Space Complexity Classes — pdf=591, printed=569
+    - Decideability — pdf=593, printed=571
+  - Neural Representations — pdf=595, printed=573
+    - Neural Networks — pdf=595, printed=573
+    - Feedforward Networks — pdf=596, printed=574
+    - Parameter Regularization — pdf=599, printed=577
+    - Convolutional Neural Networks — pdf=601, printed=579
+    - Recurrent Networks — pdf=603, printed=581
+    - Autoencoder Networks — pdf=606, printed=584
+    - Adversarial Networks — pdf=608, printed=586
+  - Search Algorithms — pdf=613, printed=591
+    - Search Problems — pdf=613, printed=591
+    - Search Graphs — pdf=614, printed=592
+    - Forward Search — pdf=614, printed=592
+    - Branch and Bound — pdf=615, printed=593
+    - Dynamic Programming — pdf=618, printed=596
+    - Heuristic Search — pdf=618, printed=596
+  - Problems — pdf=623, printed=601
+    - Hex World — pdf=623, printed=601
+    - 2048 — pdf=624, printed=602
+    - Cart-Pole — pdf=625, printed=603
+    - Mountain Car — pdf=626, printed=604
+    - Simple Regulator — pdf=627, printed=605
+    - Aircraft Collision Avoidance — pdf=628, printed=606
+    - Crying Baby — pdf=629, printed=607
+    - Machine Replacement — pdf=631, printed=609
+    - Catch — pdf=632, printed=610
+    - Prisoner's Dilemma — pdf=635, printed=613
+    - Rock-Paper-Scissors — pdf=635, printed=613
+    - Traveler's Dilemma — pdf=636, printed=614
+    - Predator-Prey Hex World — pdf=637, printed=615
+    - Multi-Caregiver Crying Baby — pdf=638, printed=616
+    - Collaborative Predator-Prey Hex World — pdf=639, printed=617
+  - Julia — pdf=641, printed=619
+    - Types — pdf=641, printed=619
+    - Functions — pdf=654, printed=632
+    - Control Flow — pdf=657, printed=635
+    - Packages — pdf=659, printed=637
+    - Convenience Functions — pdf=662, printed=640
+- References — pdf=665, printed=643
+- Index — pdf=683, printed=661

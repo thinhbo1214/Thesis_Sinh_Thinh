@@ -1,0 +1,17 @@
+# Đã chạy trên Python 3.13.2 (Windows) ở tuần 3; tuần 2 Thịnh chạy trên 3.14.2
+econml==0.17.1
+lightgbm==4.7.0
+scikit-learn==1.9.1
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1        # đọc/ghi parquet (data/processed/ho/*.parquet)
+matplotlib==3.11.2
+polars==2.2.0          # chỉ dùng trong archive/x5_tuan2 (features.py X5); luồng chính không cần
+
+# Phần B, C (Sinh)
+scipy==1.18.1          # linprog (HiGHS) cho quy hoạch tuyến tính
+pytest==9.2.0
+
+# Giao diện (app/, bản cơ bản chạy localhost)
+streamlit==1.68.0
+plotly==7.2.0

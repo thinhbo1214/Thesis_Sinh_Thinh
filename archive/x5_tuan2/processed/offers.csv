@@ -1,0 +1,4 @@
+﻿ma_goi,ten_goi,chi_phi_moi_khach,gamma,k,gia_dinh,ghi_chu
+nhe,Nhẹ,5000,0.5,0.7071067811865476,True,GIẢ ĐỊNH: gói và chi phí đều giả định
+chuan,Chuẩn,10000,0.5,1.0,True,Ứng với treatment thật trong X5 (k = 1); chi phí 10.000đ là GIẢ ĐỊNH; X5 gốc tính bằng rúp
+manh,Mạnh,20000,0.5,1.4142135623730951,True,GIẢ ĐỊNH: gói và chi phí đều giả định
